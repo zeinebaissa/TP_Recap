@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Ligne 1 main
+=======
+Ligne 1 feature
+>>>>>>> feature-calcul
